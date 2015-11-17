@@ -1,0 +1,1 @@
+使用support.v4包下的ViewDragHelper实现QQ5.0侧滑
